@@ -1,0 +1,12 @@
+*.parquet
+*.sqlite
+*.sqlite-*
+*.db
+*.csv
+!data/taxi_zone_lookup.csv
+.env
+.env.*
+**/node_data/
+**/internal/
+
+workflows/recovery_reference/
